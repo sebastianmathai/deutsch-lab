@@ -1,0 +1,3759 @@
+[
+  {
+    "id": "nom",
+    "title": "Nominativ",
+    "english": "Nominative subject",
+    "level": "A1",
+    "category": "Kasus",
+    "visual": "Kasus",
+    "sources": [
+      "A1.11",
+      "B2.9"
+    ],
+    "prerequisites": [],
+    "related": [
+      "akk",
+      "dat"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Who or what agrees with the verb? Find the subject even when it comes last.",
+      "Wer oder was bestimmt die Verbform? Suche das Subjekt auch am Satzende."
+    ],
+    "detail": [
+      "The subject controls person and number. Ask wer or was and choose der, die, das or plural die. Compare der Bus fährt with die Busse fahren.",
+      "Das Subjekt bestimmt Person und Numerus. Frage wer oder was und wähle der, die, das oder die im Plural. Vergleiche der Bus fährt und die Busse fahren."
+    ],
+    "exception": [
+      "After sein, bleiben and werden a second noun can also be nominative. Position alone is unreliable.",
+      "Nach sein, bleiben und werden kann auch ein zweites Nomen im Nominativ stehen. Die Position allein reicht nicht."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "",
+        "word": "Der",
+        "wrong": "Den",
+        "after": " Drucker funktioniert wieder.",
+        "en": "The printer works again."
+      },
+      {
+        "key": 1,
+        "before": "Heute kommt ",
+        "word": "die",
+        "wrong": "der",
+        "after": " Post später.",
+        "en": "The mail comes later today."
+      },
+      {
+        "key": 2,
+        "before": "",
+        "word": "Das",
+        "wrong": "Dem",
+        "after": " Fenster bleibt offen.",
+        "en": "The window stays open."
+      },
+      {
+        "key": 3,
+        "before": "Am Gleis wartet ",
+        "word": "ein",
+        "wrong": "einen",
+        "after": " Mann.",
+        "en": "A man is waiting on the platform."
+      },
+      {
+        "key": 4,
+        "before": "",
+        "word": "Die",
+        "wrong": "Den",
+        "after": " Kinder lachen laut.",
+        "en": "The children are laughing loudly."
+      }
+    ]
+  },
+  {
+    "id": "akk",
+    "title": "Akkusativ",
+    "english": "Accusative object",
+    "level": "A1",
+    "category": "Kasus",
+    "visual": "Kasus",
+    "sources": [
+      "A1.18",
+      "B2.9"
+    ],
+    "prerequisites": [
+      "nom"
+    ],
+    "related": [
+      "dat"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Ask wen or was about the direct object of a verb like suchen.",
+      "Frage bei Verben wie suchen nach dem direkten Objekt mit wen oder was."
+    ],
+    "detail": [
+      "Masculine singular der and ein become den and einen. Feminine, neuter and plural articles look like the nominative. Für also requires Akkusativ.",
+      "Maskulin Singular wird aus der und ein den und einen. Femininum, Neutrum und Plural sehen wie im Nominativ aus. Auch für verlangt den Akkusativ."
+    ],
+    "exception": [
+      "Check the verb first. Helfen takes Dativ even when English suggests a direct object.",
+      "Prüfe zuerst das Verb. Helfen verlangt den Dativ, auch wenn man im Englischen ein direktes Objekt erwartet."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich suche ",
+        "word": "den",
+        "wrong": "der",
+        "after": " Schlüssel.",
+        "en": "I am looking for the key."
+      },
+      {
+        "key": 1,
+        "before": "Wir buchen ",
+        "word": "einen",
+        "wrong": "einem",
+        "after": " Flug.",
+        "en": "We are booking a flight."
+      },
+      {
+        "key": 2,
+        "before": "Er öffnet ",
+        "word": "das",
+        "wrong": "dem",
+        "after": " Paket.",
+        "en": "He opens the parcel."
+      },
+      {
+        "key": 3,
+        "before": "Sie bezahlt ",
+        "word": "die",
+        "wrong": "der",
+        "after": " Rechnung.",
+        "en": "She pays the bill."
+      },
+      {
+        "key": 4,
+        "before": "Das ist für ",
+        "word": "den",
+        "wrong": "dem",
+        "after": " Mann.",
+        "en": "That is for the man."
+      }
+    ]
+  },
+  {
+    "id": "dat",
+    "title": "Dativ",
+    "english": "Dative and recipients",
+    "level": "A1",
+    "category": "Kasus",
+    "visual": "Kasus",
+    "sources": [
+      "A1.23",
+      "A2.4",
+      "B2.9"
+    ],
+    "prerequisites": [
+      "akk"
+    ],
+    "related": [
+      "wechsel"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Use wem to identify a recipient. Some verbs and prepositions also require Dativ.",
+      "Mit wem erfragst du den Empfänger. Manche Verben und Präpositionen verlangen ebenfalls den Dativ."
+    ],
+    "detail": [
+      "Use dem for masculine and neuter, der for feminine and den for plural. Add plural -n where possible. Helfen, danken and mit govern Dativ.",
+      "Maskulin und neutral steht dem, feminin der und im Plural den. Ergänze im Plural möglichst -n. Helfen, danken und mit verlangen den Dativ."
+    ],
+    "exception": [
+      "No extra -n on plurals ending in -n or -s. Compare den Kindern with den Autos.",
+      "Kein zusätzliches -n bei Pluralformen auf -n oder -s. Vergleiche den Kindern und den Autos."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich helfe ",
+        "word": "dem",
+        "wrong": "den",
+        "after": " Mann.",
+        "en": "I help the man."
+      },
+      {
+        "key": 1,
+        "before": "Wir danken ",
+        "word": "der",
+        "wrong": "die",
+        "after": " Ärztin.",
+        "en": "We thank the doctor."
+      },
+      {
+        "key": 2,
+        "before": "Sie fährt mit ",
+        "word": "dem",
+        "wrong": "das",
+        "after": " Auto.",
+        "en": "She travels by car."
+      },
+      {
+        "key": 3,
+        "before": "Er zeigt ",
+        "word": "den",
+        "wrong": "die",
+        "after": " Kindern das Bild.",
+        "en": "He shows the children the picture."
+      },
+      {
+        "key": 4,
+        "before": "Ich antworte ",
+        "word": "einer",
+        "wrong": "eine",
+        "after": " Freundin.",
+        "en": "I reply to a friend."
+      }
+    ]
+  },
+  {
+    "id": "wechsel",
+    "title": "Wechselpräpositionen",
+    "english": "Two-way prepositions",
+    "level": "A2",
+    "category": "Präpositionen",
+    "visual": "Position",
+    "sources": [
+      "A2.20",
+      "B1.18"
+    ],
+    "prerequisites": [
+      "akk",
+      "dat"
+    ],
+    "related": [
+      "adj"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Location or destination? Choose between Dativ and Akkusativ.",
+      "Ort oder Ziel? Wähle zwischen Dativ und Akkusativ."
+    ],
+    "detail": [
+      "With an, auf, hinter, in, neben, über, unter, vor and zwischen, use Dativ for an existing spatial relation (wo?) and Akkusativ to establish a new one (wohin?).",
+      "Bei an, auf, hinter, in, neben, über, unter, vor und zwischen steht der Dativ für eine bestehende Lage (wo?) und der Akkusativ für eine neue räumliche Beziehung (wohin?)."
+    ],
+    "exception": [
+      "Movement within a place still takes Dativ. Fixed verb combinations like warten auf + Akkusativ follow their own rule.",
+      "Bewegung innerhalb eines Ortes steht weiter mit Dativ. Feste Verbindungen wie warten auf + Akkusativ haben eigene Regeln."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich laufe ",
+        "word": "im",
+        "wrong": "in der",
+        "after": " Park.",
+        "en": "I run in the park."
+      },
+      {
+        "key": 1,
+        "before": "Ich gehe in ",
+        "word": "die",
+        "wrong": "den",
+        "after": " Schule.",
+        "en": "I go to school."
+      },
+      {
+        "key": 2,
+        "before": "Ich bin in ",
+        "word": "der",
+        "wrong": "dem",
+        "after": " Schule.",
+        "en": "I am at school."
+      },
+      {
+        "key": 3,
+        "before": "Wir legen den Brief auf ",
+        "word": "den",
+        "wrong": "der",
+        "after": " Tisch.",
+        "en": "We put the letter on the table."
+      },
+      {
+        "key": 4,
+        "before": "Die Katze schläft unter ",
+        "word": "dem",
+        "wrong": "den",
+        "after": " Stuhl.",
+        "en": "The cat is sleeping under the chair."
+      }
+    ]
+  },
+  {
+    "id": "adj",
+    "title": "Adjektivdeklination",
+    "english": "Adjective endings",
+    "level": "A2",
+    "category": "Adjektive",
+    "visual": "Deklination",
+    "sources": [
+      "A2.8",
+      "A2.9",
+      "B1.24"
+    ],
+    "prerequisites": [
+      "nom",
+      "akk",
+      "dat"
+    ],
+    "related": [
+      "wechsel"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Before a noun, check how much information the article already carries.",
+      "Prüfe vor einem Nomen, wie viel Information der Artikel schon trägt."
+    ],
+    "detail": [
+      "A definite article shows case and gender, leaving weak -e or -en. Without an article use strong endings. Ein words mix the systems, so ein guter Mann but einem guten Mann.",
+      "Der bestimmte Artikel zeigt Kasus und Genus, daher folgen schwache Endungen -e oder -en. Ohne Artikel stehen starke Endungen. Ein-Wörter mischen beide Systeme, also ein guter Mann, aber einem guten Mann."
+    ],
+    "exception": [
+      "After sein the adjective stays bare. Strong masculine and neuter genitive normally use -en, as in guten Weines.",
+      "Nach sein bleibt das Adjektiv ohne Endung. Im starken Genitiv Maskulinum und Neutrum steht meist -en wie in guten Weines."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich vertraue dem gut",
+        "word": "en",
+        "wrong": "er",
+        "after": " Mann.",
+        "en": "I trust the good man."
+      },
+      {
+        "key": 1,
+        "before": "Ein gut",
+        "word": "er",
+        "wrong": "e",
+        "after": " Mann hilft uns.",
+        "en": "A good man helps us."
+      },
+      {
+        "key": 2,
+        "before": "Sie kennt einen gut",
+        "word": "en",
+        "wrong": "er",
+        "after": " Mann.",
+        "en": "She knows a good man."
+      },
+      {
+        "key": 3,
+        "before": "Wir trinken kalt",
+        "word": "es",
+        "wrong": "e",
+        "after": " Wasser.",
+        "en": "We drink cold water."
+      },
+      {
+        "key": 4,
+        "before": "Die neu",
+        "word": "e",
+        "wrong": "en",
+        "after": " Wohnung ist hell.",
+        "en": "The new apartment is bright."
+      }
+    ]
+  },
+  {
+    "id": "verb",
+    "title": "Präsens",
+    "english": "Present tense regular and irregular verbs",
+    "level": "A1",
+    "category": "Verben",
+    "visual": "Zeiten",
+    "sources": [
+      "A1.3",
+      "A1.10"
+    ],
+    "prerequisites": [],
+    "related": [
+      "nom"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Match the verb to the subject.",
+      "Passe das Verb dem Subjekt an."
+    ],
+    "detail": [
+      "Regular endings are -e, -st, -t, -en, -t, -en. Strong verbs may change their vowel with du and er.",
+      "Regelmäßig sind -e, -st, -t, -en, -t, -en. Starke Verben wechseln teils den Vokal bei du und er."
+    ],
+    "exception": [
+      "Add a linking e in du arbeitest. Formal Sie takes the plural form.",
+      "Achte auf das e in du arbeitest. Die Anrede Sie hat die Pluralform."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich ",
+        "word": "lerne",
+        "wrong": "lernst",
+        "after": " Deutsch.",
+        "en": "I learn German."
+      },
+      {
+        "key": 1,
+        "before": "Du ",
+        "word": "arbeitest",
+        "wrong": "arbeitst",
+        "after": " heute.",
+        "en": "You work today."
+      },
+      {
+        "key": 2,
+        "before": "Er ",
+        "word": "liest",
+        "wrong": "lest",
+        "after": " viel.",
+        "en": "He reads a lot."
+      },
+      {
+        "key": 3,
+        "before": "Ihr ",
+        "word": "fahrt",
+        "wrong": "fährt",
+        "after": " früh.",
+        "en": "You all leave early."
+      },
+      {
+        "key": 4,
+        "before": "Wir ",
+        "word": "haben",
+        "wrong": "hat",
+        "after": " Hunger.",
+        "en": "We are hungry."
+      }
+    ]
+  },
+  {
+    "id": "pron",
+    "title": "Personalpronomen",
+    "english": "Personal pronouns and address",
+    "level": "A1",
+    "category": "Pronomen",
+    "visual": "Deklination",
+    "sources": [
+      "A1.6",
+      "A1.13",
+      "A1.20",
+      "A1.24"
+    ],
+    "prerequisites": [
+      "nom"
+    ],
+    "related": [
+      "dat"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Replace a known person or thing.",
+      "Ersetze eine bekannte Person oder Sache."
+    ],
+    "detail": [
+      "Use ich for a subject, mich as direct object and mir after helfen. Match er, sie or es to grammatical gender.",
+      "Ich steht als Subjekt, mich als direktes Objekt und mir nach helfen. Er, sie oder es richtet sich nach dem Genus."
+    ],
+    "exception": [
+      "Capitalize formal Sie and Ihnen, including inside the sentence.",
+      "Schreibe die Höflichkeitsformen Sie und Ihnen auch im Satz groß."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Kannst du ",
+        "word": "mir",
+        "wrong": "mich",
+        "after": " helfen?",
+        "en": "Can you help me?"
+      },
+      {
+        "key": 1,
+        "before": "Er besucht ",
+        "word": "mich",
+        "wrong": "mir",
+        "after": " oft.",
+        "en": "He visits me often."
+      },
+      {
+        "key": 2,
+        "before": "Das Buch ist neu. ",
+        "word": "Es",
+        "wrong": "Er",
+        "after": " kostet viel.",
+        "en": "The book is new. It costs a lot."
+      },
+      {
+        "key": 3,
+        "before": "Wie heißen ",
+        "word": "Sie",
+        "wrong": "Ihnen",
+        "after": ", Frau Kern?",
+        "en": "What is your name, Ms Kern?"
+      },
+      {
+        "key": 4,
+        "before": "Das gehört ",
+        "word": "uns",
+        "wrong": "wir",
+        "after": ".",
+        "en": "That belongs to us."
+      }
+    ]
+  },
+  {
+    "id": "order",
+    "title": "Hauptsatz und Fragen",
+    "english": "Sentence structure and verb position",
+    "level": "A1",
+    "category": "Satzbau",
+    "visual": "Satzbau",
+    "sources": [
+      "A1.7",
+      "A1.26",
+      "B1.9",
+      "B2.17",
+      "B2.20"
+    ],
+    "prerequisites": [
+      "verb"
+    ],
+    "related": [
+      "nom"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Count units rather than individual words.",
+      "Zähle Satzglieder statt Wörter."
+    ],
+    "detail": [
+      "In a statement the finite verb comes second. One whole phrase can fill the first slot. Yes/no questions begin with the verb.",
+      "Im Aussagesatz steht das finite Verb an zweiter Stelle. Eine ganze Gruppe kann davorstehen. Entscheidungsfragen beginnen mit dem Verb."
+    ],
+    "exception": [
+      "A question word occupies the first position in a W-question.",
+      "Bei W-Fragen steht das Fragewort vorn."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Heute ",
+        "word": "gehe ich",
+        "wrong": "ich gehe",
+        "after": " zur Arbeit.",
+        "en": "Today I go to work."
+      },
+      {
+        "key": 1,
+        "before": "Am Montag ",
+        "word": "kommt er",
+        "wrong": "er kommt",
+        "after": " später.",
+        "en": "He is coming later on Monday."
+      },
+      {
+        "key": 2,
+        "before": "",
+        "word": "Hast du",
+        "wrong": "Hat du",
+        "after": " Zeit?",
+        "en": "Do you have time?"
+      },
+      {
+        "key": 3,
+        "before": "Wann ",
+        "word": "fährt der Zug",
+        "wrong": "der Zug fährt",
+        "after": " ab?",
+        "en": "When does the train leave?"
+      },
+      {
+        "key": 4,
+        "before": "Das Paket ",
+        "word": "holt sie",
+        "wrong": "sie holt",
+        "after": " morgen ab.",
+        "en": "She will collect the parcel tomorrow."
+      }
+    ]
+  },
+  {
+    "id": "gender",
+    "title": "Genus und Artikel",
+    "english": "Nouns and gender, definite and indefinite articles",
+    "level": "A1",
+    "category": "Nomen",
+    "visual": "Deklination",
+    "sources": [
+      "A1.11",
+      "A1.12",
+      "A1.14",
+      "A1.15",
+      "B2.3",
+      "B2.4",
+      "B2.5",
+      "B2.6",
+      "B2.13"
+    ],
+    "prerequisites": [],
+    "related": [
+      "nom"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Learn nouns with their article.",
+      "Lerne Nomen mit Artikel."
+    ],
+    "detail": [
+      "Der, die and das mark singular gender in the nominative. Introduce a new item with ein or eine. The last noun sets compound gender.",
+      "Der, die und das zeigen im Nominativ Singular das Genus. Neu ist oft ein oder eine. Im Kompositum bestimmt das letzte Nomen das Genus."
+    ],
+    "exception": [
+      "Suffixes help, but endings can mislead. The diminutive -chen is neuter even for people.",
+      "Endungen sind Hinweise. Die Verkleinerung mit -chen ist auch bei Personen neutral."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "",
+        "word": "Das",
+        "wrong": "Der",
+        "after": " Mädchen singt.",
+        "en": "The girl sings."
+      },
+      {
+        "key": 1,
+        "before": "Hier fehlt ",
+        "word": "ein",
+        "wrong": "eine",
+        "after": " Stuhl.",
+        "en": "A chair is missing here."
+      },
+      {
+        "key": 2,
+        "before": "",
+        "word": "Die",
+        "wrong": "Das",
+        "after": " Freiheit zählt.",
+        "en": "Freedom matters."
+      },
+      {
+        "key": 3,
+        "before": "Dort steht ",
+        "word": "eine",
+        "wrong": "ein",
+        "after": " Lampe.",
+        "en": "There is a lamp there."
+      },
+      {
+        "key": 4,
+        "before": "",
+        "word": "Der",
+        "wrong": "Das",
+        "after": " Haustürschlüssel fehlt.",
+        "en": "The front door key is missing."
+      }
+    ]
+  },
+  {
+    "id": "prefix",
+    "title": "Trennbare und untrennbare Verben",
+    "english": "Separable and inseparable prefixes",
+    "level": "A1",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "A1.17",
+      "B1.5"
+    ],
+    "prerequisites": [
+      "verb"
+    ],
+    "related": [
+      "order"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Listen for a stressed prefix.",
+      "Achte auf betonte Vorsilben."
+    ],
+    "detail": [
+      "A separable prefix closes the main clause. Unstressed be-, er- and ver- stay attached and block participial ge-.",
+      "Eine trennbare Vorsilbe schließt den Hauptsatz. Unbetontes be-, er- und ver- bleiben am Verb und verhindern ge-."
+    ],
+    "exception": [
+      "The prefix stays attached at the end of a subordinate clause.",
+      "Am Ende eines Nebensatzes bleibt die Vorsilbe am Verb."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich ",
+        "word": "rufe",
+        "wrong": "anrufe",
+        "after": " später an.",
+        "en": "I will call later."
+      },
+      {
+        "key": 1,
+        "before": "Der Zug ",
+        "word": "fährt",
+        "wrong": "abfährt",
+        "after": " gleich ab.",
+        "en": "The train is leaving soon."
+      },
+      {
+        "key": 2,
+        "before": "Wir haben ihn ",
+        "word": "besucht",
+        "wrong": "gebesucht",
+        "after": ".",
+        "en": "We visited him."
+      },
+      {
+        "key": 3,
+        "before": "Sie hat es ",
+        "word": "verstanden",
+        "wrong": "geverstanden",
+        "after": ".",
+        "en": "She understood it."
+      },
+      {
+        "key": 4,
+        "before": "Ich weiß, dass er früh ",
+        "word": "aufsteht",
+        "wrong": "steht auf",
+        "after": ".",
+        "en": "I know he gets up early."
+      }
+    ]
+  },
+  {
+    "id": "poss",
+    "title": "Possessivartikel",
+    "english": "Possessives",
+    "level": "A1",
+    "category": "Pronomen",
+    "visual": "Deklination",
+    "sources": [
+      "A1.21"
+    ],
+    "prerequisites": [
+      "gender"
+    ],
+    "related": [
+      "pron"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Separate the owner from the object owned.",
+      "Unterscheide Besitzer und Besitz."
+    ],
+    "detail": [
+      "The stem identifies the owner. The ending follows the case, gender and number of the next noun, like ein.",
+      "Der Stamm zeigt den Besitzer. Die Endung folgt wie bei ein dem Kasus, Genus und Numerus des nächsten Nomens."
+    ],
+    "exception": [
+      "Euer usually loses the second e before an ending.",
+      "Euer verliert vor einer Endung meist das zweite e."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Hier ist ",
+        "word": "mein",
+        "wrong": "meine",
+        "after": " Pass.",
+        "en": "Here is my passport."
+      },
+      {
+        "key": 1,
+        "before": "Sie sucht ",
+        "word": "ihren",
+        "wrong": "ihr",
+        "after": " Schal.",
+        "en": "She is looking for her scarf."
+      },
+      {
+        "key": 2,
+        "before": "Wir fahren mit ",
+        "word": "unserem",
+        "wrong": "unseren",
+        "after": " Auto.",
+        "en": "We are driving our car."
+      },
+      {
+        "key": 3,
+        "before": "Ist das ",
+        "word": "eure",
+        "wrong": "euren",
+        "after": " Wohnung?",
+        "en": "Is that your apartment?"
+      },
+      {
+        "key": 4,
+        "before": "Ich mag ",
+        "word": "deine",
+        "wrong": "dein",
+        "after": " Ideen.",
+        "en": "I like your ideas."
+      }
+    ]
+  },
+  {
+    "id": "imp",
+    "title": "Imperativ",
+    "english": "Commands and polite instructions",
+    "level": "A1",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "A1.25",
+      "B2.18"
+    ],
+    "prerequisites": [
+      "verb"
+    ],
+    "related": [
+      "pron"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Choose du, ihr or formal Sie.",
+      "Wähle du, ihr oder Sie."
+    ],
+    "detail": [
+      "For du often use the stem. For ihr keep the conjugated verb without the pronoun. Formal commands keep Sie after the verb.",
+      "Bei du steht oft der Stamm, bei ihr die Verbform ohne Pronomen. Bei der Höflichkeitsform bleibt Sie hinter dem Verb."
+    ],
+    "exception": [
+      "Strong e may become i or ie, but fahren gives fahr.",
+      "Starkes e wird teils i oder ie, aber fahren ergibt fahr."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "",
+        "word": "Lies",
+        "wrong": "Liest",
+        "after": " den Text!",
+        "en": "Read the text!"
+      },
+      {
+        "key": 1,
+        "before": "",
+        "word": "Kommt",
+        "wrong": "Kommen ihr",
+        "after": " bitte rein, Kinder!",
+        "en": "Come in, children!"
+      },
+      {
+        "key": 2,
+        "before": "",
+        "word": "Nehmen",
+        "wrong": "Nimmt",
+        "after": " Sie Platz!",
+        "en": "Take a seat!"
+      },
+      {
+        "key": 3,
+        "before": "",
+        "word": "Sei",
+        "wrong": "Bist",
+        "after": " vorsichtig!",
+        "en": "Be careful!"
+      },
+      {
+        "key": 4,
+        "before": "",
+        "word": "Fahr",
+        "wrong": "Fähr",
+        "after": " langsam!",
+        "en": "Drive slowly!"
+      }
+    ]
+  },
+  {
+    "id": "modal",
+    "title": "Modalverben",
+    "english": "Modal verbs of obligation and ability",
+    "level": "A1",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "A1.27",
+      "A2.5",
+      "B1.27",
+      "C1.14",
+      "C1.15",
+      "C1.16"
+    ],
+    "prerequisites": [
+      "verb"
+    ],
+    "related": [
+      "order"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Express necessity, permission or ability.",
+      "Drücke Pflicht, Erlaubnis oder Fähigkeit aus."
+    ],
+    "detail": [
+      "Conjugate the modal. Put the bare infinitive at the end. First and third person singular often match.",
+      "Konjugiere das Modalverb. Der Infinitiv ohne zu steht am Ende. Erste und dritte Person Singular sind oft gleich."
+    ],
+    "exception": [
+      "Nicht müssen means no obligation. Nicht dürfen forbids something.",
+      "Nicht müssen hebt die Pflicht auf. Nicht dürfen verbietet etwas."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich ",
+        "word": "kann",
+        "wrong": "kannst",
+        "after": " schwimmen.",
+        "en": "I can swim."
+      },
+      {
+        "key": 1,
+        "before": "Du ",
+        "word": "musst",
+        "wrong": "muss",
+        "after": " warten.",
+        "en": "You must wait."
+      },
+      {
+        "key": 2,
+        "before": "Ihr ",
+        "word": "dürft",
+        "wrong": "darf",
+        "after": " gehen.",
+        "en": "You may leave."
+      },
+      {
+        "key": 3,
+        "before": "Er wollte länger ",
+        "word": "bleiben",
+        "wrong": "zu bleiben",
+        "after": ".",
+        "en": "He wanted to stay longer."
+      },
+      {
+        "key": 4,
+        "before": "Wir ",
+        "word": "konnten",
+        "wrong": "konntet",
+        "after": " nicht schlafen.",
+        "en": "We could not sleep."
+      }
+    ]
+  },
+  {
+    "id": "fixed",
+    "title": "Feste Präpositionen",
+    "english": "Prepositions with fixed cases",
+    "level": "A1",
+    "category": "Präpositionen",
+    "visual": "Beispiele",
+    "sources": [
+      "A1.28",
+      "A1.32",
+      "B1.14",
+      "B1.19"
+    ],
+    "prerequisites": [
+      "dat"
+    ],
+    "related": [
+      "wechsel"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Let the preposition select the case.",
+      "Die Präposition bestimmt den Fall."
+    ],
+    "detail": [
+      "Mit, bei, seit and nach take Dativ. Durch, für, ohne and gegen take Akkusativ. Seit marks a starting point or ongoing duration.",
+      "Mit, bei, seit und nach stehen mit Dativ. Durch, für, ohne und gegen mit Akkusativ. Seit markiert Beginn oder bisherige Dauer."
+    ],
+    "exception": [
+      "Wegen usually takes Genitiv in formal prose. Dativ occurs in speech.",
+      "Wegen steht in formeller Sprache meist mit Genitiv. Mündlich kommt Dativ vor."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich fahre mit ",
+        "word": "dem",
+        "wrong": "das",
+        "after": " Auto.",
+        "en": "I travel by car."
+      },
+      {
+        "key": 1,
+        "before": "Wir gehen durch ",
+        "word": "den",
+        "wrong": "dem",
+        "after": " Park.",
+        "en": "We walk through the park."
+      },
+      {
+        "key": 2,
+        "before": "Das Geschenk ist für ",
+        "word": "den",
+        "wrong": "der",
+        "after": " Mann.",
+        "en": "The gift is for the man."
+      },
+      {
+        "key": 3,
+        "before": "Sie wohnt seit ",
+        "word": "einem",
+        "wrong": "einen",
+        "after": " Jahr hier.",
+        "en": "She has lived here for a year."
+      },
+      {
+        "key": 4,
+        "before": "Ohne ",
+        "word": "meinen",
+        "wrong": "meinem",
+        "after": " Ausweis geht es nicht.",
+        "en": "It cannot be done without my ID."
+      }
+    ]
+  },
+  {
+    "id": "perfekt",
+    "title": "Perfekt",
+    "english": "Conversational past",
+    "level": "A1",
+    "category": "Verben",
+    "visual": "Zeiten",
+    "sources": [
+      "A1.29",
+      "B1.3",
+      "B1.4",
+      "B1.5"
+    ],
+    "prerequisites": [
+      "verb"
+    ],
+    "related": [
+      "prefix"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Talk about completed events in conversation.",
+      "Erzähle mündlich von vergangenen Ereignissen."
+    ],
+    "detail": [
+      "Combine present haben or sein with a final past participle. Many changes of place or state use sein.",
+      "Verbinde haben oder sein im Präsens mit dem Partizip II am Ende. Viele Orts- oder Zustandswechsel stehen mit sein."
+    ],
+    "exception": [
+      "Transitive uses often take haben even with a movement verb. Verbs in -ieren omit ge-.",
+      "Transitive Verwendungen haben oft haben, auch bei Bewegung. Verben auf -ieren stehen ohne ge-."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich ",
+        "word": "bin",
+        "wrong": "habe",
+        "after": " nach Hause gegangen.",
+        "en": "I went home."
+      },
+      {
+        "key": 1,
+        "before": "Er ",
+        "word": "hat",
+        "wrong": "ist",
+        "after": " Reis gekocht.",
+        "en": "He cooked rice."
+      },
+      {
+        "key": 2,
+        "before": "Wir haben lange ",
+        "word": "telefoniert",
+        "wrong": "getelefoniert",
+        "after": ".",
+        "en": "We spoke on the phone for a long time."
+      },
+      {
+        "key": 3,
+        "before": "Sie ist früh ",
+        "word": "aufgestanden",
+        "wrong": "geaufstanden",
+        "after": ".",
+        "en": "She got up early."
+      },
+      {
+        "key": 4,
+        "before": "Ihr habt das Buch ",
+        "word": "gelesen",
+        "wrong": "geliest",
+        "after": ".",
+        "en": "You all read the book."
+      }
+    ]
+  },
+  {
+    "id": "connect",
+    "title": "Konjunktionen und Konnektoren",
+    "english": "Coordinating conjunctions and connectors",
+    "level": "A1",
+    "category": "Satzbau",
+    "visual": "Satzbau",
+    "sources": [
+      "A1.31",
+      "B1.37",
+      "B1.38"
+    ],
+    "prerequisites": [
+      "order"
+    ],
+    "related": [
+      "sub"
+    ],
+    "difficulty": 1,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Connect two independent statements.",
+      "Verbinde zwei selbständige Aussagen."
+    ],
+    "detail": [
+      "Und, aber and denn precede the first field. Deshalb and trotzdem can fill it, so the finite verb follows immediately.",
+      "Und, aber und denn stehen vor dem Vorfeld. Deshalb und trotzdem können es besetzen, dann folgt direkt das finite Verb."
+    ],
+    "exception": [
+      "Sondern corrects a negated alternative. Paired connectors can link phrases too.",
+      "Sondern korrigiert eine verneinte Alternative. Doppelkonnektoren verbinden auch Satzteile."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Es regnet, aber ",
+        "word": "ich gehe",
+        "wrong": "gehe ich",
+        "after": " raus.",
+        "en": "It is raining but I go out."
+      },
+      {
+        "key": 1,
+        "before": "Ich bleibe, denn ",
+        "word": "ich bin",
+        "wrong": "bin ich",
+        "after": " müde.",
+        "en": "I am staying because I am tired."
+      },
+      {
+        "key": 2,
+        "before": "Deshalb ",
+        "word": "nehme ich",
+        "wrong": "ich nehme",
+        "after": " den Bus.",
+        "en": "That is why I take the bus."
+      },
+      {
+        "key": 3,
+        "before": "Trotzdem ",
+        "word": "hilft er",
+        "wrong": "er hilft",
+        "after": " uns.",
+        "en": "He helps us anyway."
+      },
+      {
+        "key": 4,
+        "before": "Sie trinkt nicht Tee, ",
+        "word": "sondern",
+        "wrong": "denn",
+        "after": " Kaffee.",
+        "en": "She drinks coffee instead of tea."
+      }
+    ]
+  },
+  {
+    "id": "sub",
+    "title": "Nebensätze",
+    "english": "Subordinate clauses and reasons",
+    "level": "A2",
+    "category": "Satzbau",
+    "visual": "Satzbau",
+    "sources": [
+      "A2.3",
+      "A2.10",
+      "A2.18",
+      "A2.30",
+      "B1.9",
+      "B1.10",
+      "B1.11",
+      "B2.35",
+      "B2.27",
+      "B2.34"
+    ],
+    "prerequisites": [
+      "order"
+    ],
+    "related": [
+      "connect"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Attach a reason, condition or reported thought.",
+      "Ergänze einen Grund, eine Bedingung oder einen Gedanken."
+    ],
+    "detail": [
+      "Weil, wenn, ob and dass send the finite verb to the end. A fronted subordinate clause fills one slot before the main verb.",
+      "Weil, wenn, ob und dass schicken das finite Verb ans Ende. Ein vorangestellter Nebensatz besetzt das Vorfeld."
+    ],
+    "exception": [
+      "In a perfect construction with a replacement infinitive, haben can precede both infinitives.",
+      "Beim Perfekt mit Ersatzinfinitiv kann haben vor beiden Infinitiven stehen."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich bleibe zu Hause, weil ich krank ",
+        "word": "bin",
+        "wrong": "ist",
+        "after": ".",
+        "en": "I am staying home because I am ill."
+      },
+      {
+        "key": 1,
+        "before": "Ich glaube, dass ",
+        "word": "er schläft",
+        "wrong": "schläft er",
+        "after": ".",
+        "en": "I think he is sleeping."
+      },
+      {
+        "key": 2,
+        "before": "Wenn es regnet, ",
+        "word": "bleiben wir",
+        "wrong": "wir bleiben",
+        "after": " hier.",
+        "en": "If it rains we stay here."
+      },
+      {
+        "key": 3,
+        "before": "Sie fragt, ob ",
+        "word": "ich komme",
+        "wrong": "komme ich",
+        "after": ".",
+        "en": "She asks if I am coming."
+      },
+      {
+        "key": 4,
+        "before": "Sag mir, wann ",
+        "word": "du gehst",
+        "wrong": "gehst du",
+        "after": ".",
+        "en": "Tell me when you are leaving."
+      }
+    ]
+  },
+  {
+    "id": "gen",
+    "title": "Genitiv",
+    "english": "Possession and genitive",
+    "level": "A2",
+    "category": "Kasus",
+    "visual": "Deklination",
+    "sources": [
+      "A2.6",
+      "B1.13",
+      "B1.14",
+      "B2.10"
+    ],
+    "prerequisites": [
+      "dat"
+    ],
+    "related": [
+      "weak"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Ask wessen to link an owner and a noun.",
+      "Frage mit wessen nach der Zugehörigkeit."
+    ],
+    "detail": [
+      "Use des with masculine and neuter singular, usually adding -(e)s to the noun. Feminine and plural take der.",
+      "Maskulin und neutral Singular steht des, meist mit -(e)s am Nomen. Feminin und Plural steht der."
+    ],
+    "exception": [
+      "Weak masculine nouns keep -(e)n. In conversation von with Dativ often replaces possession.",
+      "Schwache Maskulina behalten -(e)n. Mündlich steht oft von mit Dativ."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Das ist der Hut ",
+        "word": "des",
+        "wrong": "dem",
+        "after": " Mannes.",
+        "en": "That is the man's hat."
+      },
+      {
+        "key": 1,
+        "before": "Die Tür ",
+        "word": "des",
+        "wrong": "der",
+        "after": " Hauses ist blau.",
+        "en": "The door of the house is blue."
+      },
+      {
+        "key": 2,
+        "before": "Der Preis ",
+        "word": "der",
+        "wrong": "die",
+        "after": " Reise steigt.",
+        "en": "The cost of the trip is rising."
+      },
+      {
+        "key": 3,
+        "before": "Das Ende ",
+        "word": "des",
+        "wrong": "den",
+        "after": " Films fehlt.",
+        "en": "The end of the film is missing."
+      },
+      {
+        "key": 4,
+        "before": "Die Namen ",
+        "word": "der",
+        "wrong": "den",
+        "after": " Kinder sind bekannt.",
+        "en": "The children's names are known."
+      }
+    ]
+  },
+  {
+    "id": "weak",
+    "title": "N-Deklination",
+    "english": "Weak masculine nouns",
+    "level": "A2",
+    "category": "Nomen",
+    "visual": "Beispiele",
+    "sources": [
+      "A2.7",
+      "B2.11"
+    ],
+    "prerequisites": [
+      "akk"
+    ],
+    "related": [
+      "gen"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Look beyond the article for case markers.",
+      "Suche Kasuszeichen auch am Nomen."
+    ],
+    "detail": [
+      "Many masculine person nouns in -e, -ent and -ist add -(e)n outside nominative singular.",
+      "Viele maskuline Personenbezeichnungen auf -e, -ent und -ist erhalten außer im Nominativ Singular -(e)n."
+    ],
+    "exception": [
+      "Name has the special genitive Namens. Do not extend this pattern to all masculine nouns.",
+      "Name hat den besonderen Genitiv Namens. Das Muster gilt nicht für alle Maskulina."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Wir treffen den ",
+        "word": "Kollegen",
+        "wrong": "Kollege",
+        "after": ".",
+        "en": "We meet the colleague."
+      },
+      {
+        "key": 1,
+        "before": "Das hilft dem ",
+        "word": "Studenten",
+        "wrong": "Student",
+        "after": ".",
+        "en": "That helps the student."
+      },
+      {
+        "key": 2,
+        "before": "Sie ruft den ",
+        "word": "Journalisten",
+        "wrong": "Journalist",
+        "after": " an.",
+        "en": "She calls the journalist."
+      },
+      {
+        "key": 3,
+        "before": "Der ",
+        "word": "Junge",
+        "wrong": "Jungen",
+        "after": " spielt draußen.",
+        "en": "The boy is playing outside."
+      },
+      {
+        "key": 4,
+        "before": "Ich kenne den ",
+        "word": "Kunden",
+        "wrong": "Kunde",
+        "after": ".",
+        "en": "I know the customer."
+      }
+    ]
+  },
+  {
+    "id": "compare",
+    "title": "Komparativ und Superlativ",
+    "english": "Comparisons",
+    "level": "A2",
+    "category": "Adjektive",
+    "visual": "Beispiele",
+    "sources": [
+      "A2.11",
+      "A1.16"
+    ],
+    "prerequisites": [
+      "adj"
+    ],
+    "related": [
+      "gender"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Compare two items or identify an extreme.",
+      "Vergleiche zwei Dinge oder nenne einen Höchstwert."
+    ],
+    "detail": [
+      "Use -er with als for differences and so … wie for equality. Predicative superlatives often use am … -sten.",
+      "Nutze -er mit als bei Unterschieden und so … wie bei Gleichheit. Prädikativ steht oft am … -sten."
+    ],
+    "exception": [
+      "Some forms change completely, as in gut, besser, am besten.",
+      "Manche Formen ändern sich ganz wie gut, besser, am besten."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Mein Rad ist schneller ",
+        "word": "als",
+        "wrong": "wie der",
+        "after": " deins.",
+        "en": "My bike is faster than yours."
+      },
+      {
+        "key": 1,
+        "before": "Er ist so alt ",
+        "word": "wie",
+        "wrong": "als",
+        "after": " ich.",
+        "en": "He is as old as I am."
+      },
+      {
+        "key": 2,
+        "before": "Heute geht es mir ",
+        "word": "besser",
+        "wrong": "guter",
+        "after": ".",
+        "en": "I feel better today."
+      },
+      {
+        "key": 3,
+        "before": "Hier schläft man am ",
+        "word": "besten",
+        "wrong": "besser",
+        "after": ".",
+        "en": "This is the best place to sleep."
+      },
+      {
+        "key": 4,
+        "before": "Der neue Weg ist ",
+        "word": "kürzer",
+        "wrong": "kurzer",
+        "after": ".",
+        "en": "The new route is shorter."
+      }
+    ]
+  },
+  {
+    "id": "reflex",
+    "title": "Reflexive Verben und Pronomen",
+    "english": "Reflexive pronouns",
+    "level": "A2",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "A2.13"
+    ],
+    "prerequisites": [
+      "pron"
+    ],
+    "related": [
+      "dat"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Refer back to the subject.",
+      "Beziehe dich auf das Subjekt."
+    ],
+    "detail": [
+      "Match mich, dich, sich, uns, euch, sich to the subject. A separate direct object often leaves a dative reflexive.",
+      "Passe mich, dich, sich, uns, euch, sich dem Subjekt an. Neben einem direkten Objekt steht das Reflexivpronomen oft im Dativ."
+    ],
+    "exception": [
+      "Only first and second singular show the contrast mir versus mich and dir versus dich.",
+      "Nur in der ersten und zweiten Person Singular sieht man mir oder mich und dir oder dich."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich freue ",
+        "word": "mich",
+        "wrong": "mir",
+        "after": " auf morgen.",
+        "en": "I look forward to tomorrow."
+      },
+      {
+        "key": 1,
+        "before": "Du wäschst ",
+        "word": "dir",
+        "wrong": "dich",
+        "after": " die Hände.",
+        "en": "You wash your hands."
+      },
+      {
+        "key": 2,
+        "before": "Sie beeilt ",
+        "word": "sich",
+        "wrong": "ihr",
+        "after": ".",
+        "en": "She hurries."
+      },
+      {
+        "key": 3,
+        "before": "Wir erinnern ",
+        "word": "uns",
+        "wrong": "sich",
+        "after": " daran.",
+        "en": "We remember it."
+      },
+      {
+        "key": 4,
+        "before": "Ihr müsst ",
+        "word": "euch",
+        "wrong": "sich",
+        "after": " setzen.",
+        "en": "You all need to sit down."
+      }
+    ]
+  },
+  {
+    "id": "prepverb",
+    "title": "Präpositionalobjekte",
+    "english": "Verbs with prepositions",
+    "level": "A2",
+    "category": "Präpositionen",
+    "visual": "Beispiele",
+    "sources": [
+      "A2.14",
+      "A2.16",
+      "B1.33",
+      "B1.34",
+      "B2.23"
+    ],
+    "prerequisites": [
+      "fixed"
+    ],
+    "related": [
+      "wechsel"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Learn the verb, preposition and case together.",
+      "Lerne Verb, Präposition und Kasus zusammen."
+    ],
+    "detail": [
+      "Warten auf takes Akkusativ and träumen von takes Dativ. Replace a thing with da plus preposition, inserting r before a vowel.",
+      "Warten auf verlangt Akkusativ und träumen von Dativ. Ersetze eine Sache durch da plus Präposition, vor Vokalen mit r."
+    ],
+    "exception": [
+      "For people use the preposition and a personal pronoun.",
+      "Bei Personen steht die Präposition mit Personalpronomen."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Wir warten auf ",
+        "word": "den",
+        "wrong": "dem",
+        "after": " Zug.",
+        "en": "We are waiting for the train."
+      },
+      {
+        "key": 1,
+        "before": "Ich träume von ",
+        "word": "einer",
+        "wrong": "eine",
+        "after": " Reise.",
+        "en": "I dream of a trip."
+      },
+      {
+        "key": 2,
+        "before": "Sie denkt an ",
+        "word": "ihn",
+        "wrong": "ihm",
+        "after": ".",
+        "en": "She thinks of him."
+      },
+      {
+        "key": 3,
+        "before": "Ich freue mich ",
+        "word": "darauf",
+        "wrong": "daauf",
+        "after": ".",
+        "en": "I am looking forward to it."
+      },
+      {
+        "key": 4,
+        "before": "Er nimmt an ",
+        "word": "dem",
+        "wrong": "den",
+        "after": " Kurs teil.",
+        "en": "He attends the course."
+      }
+    ]
+  },
+  {
+    "id": "k2",
+    "title": "Konjunktiv II",
+    "english": "Politeness and hypothetical conditions",
+    "level": "A2",
+    "category": "Verben",
+    "visual": "Umformung",
+    "sources": [
+      "A2.19",
+      "B1.15",
+      "B1.16",
+      "B1.17",
+      "C1.25",
+      "C1.27",
+      "C1.28",
+      "C1.29",
+      "C1.30"
+    ],
+    "prerequisites": [
+      "modal"
+    ],
+    "related": [
+      "k1"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Soften a request or imagine an alternative.",
+      "Formuliere höflich oder stelle dir eine Alternative vor."
+    ],
+    "detail": [
+      "Use hätte, wäre, könnte or würde with an infinitive for hypothetical present meanings. Conditional clauses can start with wenn.",
+      "Nutze hätte, wäre, könnte oder würde mit Infinitiv für irreale Gegenwart. Bedingungssätze beginnen oft mit wenn."
+    ],
+    "exception": [
+      "Past counterfactuals usually require hätte or wäre and a participle.",
+      "Für die irreale Vergangenheit braucht man meist hätte oder wäre und ein Partizip."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "",
+        "word": "Könnten",
+        "wrong": "Könntest",
+        "after": " Sie mir helfen?",
+        "en": "Could you help me?"
+      },
+      {
+        "key": 1,
+        "before": "Wenn ich Zeit ",
+        "word": "hätte",
+        "wrong": "hätten",
+        "after": ", käme ich.",
+        "en": "If I had time I would come."
+      },
+      {
+        "key": 2,
+        "before": "Sie ",
+        "word": "würde",
+        "wrong": "würden",
+        "after": " gern tanzen.",
+        "en": "She would like to dance."
+      },
+      {
+        "key": 3,
+        "before": "Ich ",
+        "word": "wäre",
+        "wrong": "wären",
+        "after": " gern dabei.",
+        "en": "I would love to join."
+      },
+      {
+        "key": 4,
+        "before": "Wir ",
+        "word": "hätten",
+        "wrong": "hätte",
+        "after": " früher buchen sollen.",
+        "en": "We should have booked earlier."
+      }
+    ]
+  },
+  {
+    "id": "past",
+    "title": "Präteritum",
+    "english": "Simple past",
+    "level": "A2",
+    "category": "Verben",
+    "visual": "Zeiten",
+    "sources": [
+      "A1.22",
+      "A2.23",
+      "B1.6",
+      "B1.7"
+    ],
+    "prerequisites": [
+      "verb"
+    ],
+    "related": [
+      "perfekt"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Tell a story in the past.",
+      "Erzähle eine Geschichte in der Vergangenheit."
+    ],
+    "detail": [
+      "Weak verbs add -te and personal endings. Strong verbs change the stem vowel. First and third singular match.",
+      "Schwache Verben bilden -te mit Personalendung. Starke Verben wechseln den Stammvokal. Erste und dritte Person Singular sind gleich."
+    ],
+    "exception": [
+      "War and hatte are common even in everyday conversation.",
+      "War und hatte sind auch im Gespräch häufig."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Gestern ",
+        "word": "war",
+        "wrong": "waren",
+        "after": " ich müde.",
+        "en": "I was tired yesterday."
+      },
+      {
+        "key": 1,
+        "before": "Wir ",
+        "word": "hatten",
+        "wrong": "hatte",
+        "after": " Glück.",
+        "en": "We were lucky."
+      },
+      {
+        "key": 2,
+        "before": "Der Gast ",
+        "word": "nahm",
+        "wrong": "nehmte",
+        "after": " Platz.",
+        "en": "The guest sat down."
+      },
+      {
+        "key": 3,
+        "before": "Es ",
+        "word": "regnete",
+        "wrong": "regnte",
+        "after": " lange.",
+        "en": "It rained for a long time."
+      },
+      {
+        "key": 4,
+        "before": "Sie ",
+        "word": "schrieb",
+        "wrong": "schreibte",
+        "after": " einen Brief.",
+        "en": "She wrote a letter."
+      }
+    ]
+  },
+  {
+    "id": "relative",
+    "title": "Relativsätze",
+    "english": "Relative clauses",
+    "level": "A2",
+    "category": "Satzbau",
+    "visual": "Umformung",
+    "sources": [
+      "A2.25",
+      "B1.22"
+    ],
+    "prerequisites": [
+      "sub"
+    ],
+    "related": [
+      "dat"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Describe a noun more precisely.",
+      "Beschreibe ein Nomen genauer."
+    ],
+    "detail": [
+      "Take gender and number from the preceding noun, but choose the case inside the relative clause. Close with the finite verb.",
+      "Genus und Numerus kommen vom Bezugswort, der Kasus aus dem Relativsatz. Das finite Verb steht am Ende."
+    ],
+    "exception": [
+      "Plural dative is denen. Possession uses dessen or deren.",
+      "Im Dativ Plural steht denen. Besitz zeigen dessen und deren."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Hier ist der Bus, ",
+        "word": "der",
+        "wrong": "den",
+        "after": " zum Markt fährt.",
+        "en": "Here is the bus that goes to the market."
+      },
+      {
+        "key": 1,
+        "before": "Das ist der Kurs, ",
+        "word": "den",
+        "wrong": "der",
+        "after": " ich mag.",
+        "en": "That is the course I like."
+      },
+      {
+        "key": 2,
+        "before": "Ich sehe die Frau, ",
+        "word": "der",
+        "wrong": "die",
+        "after": " du hilfst.",
+        "en": "I see the woman you help."
+      },
+      {
+        "key": 3,
+        "before": "Das sind die Leute, ",
+        "word": "denen",
+        "wrong": "den",
+        "after": " wir danken.",
+        "en": "Those are the people we thank."
+      },
+      {
+        "key": 4,
+        "before": "Hier wohnt der Mann, ",
+        "word": "dessen",
+        "wrong": "deren",
+        "after": " Auto fehlt.",
+        "en": "The man whose car is missing lives here."
+      }
+    ]
+  },
+  {
+    "id": "plus",
+    "title": "Plusquamperfekt",
+    "english": "Past perfect",
+    "level": "A2",
+    "category": "Verben",
+    "visual": "Zeiten",
+    "sources": [
+      "A2.27",
+      "B1.8",
+      "B1.21"
+    ],
+    "prerequisites": [
+      "perfekt",
+      "past"
+    ],
+    "related": [
+      "sub"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Mark the earlier of two past events.",
+      "Markiere das frühere von zwei vergangenen Ereignissen."
+    ],
+    "detail": [
+      "Use hatte or war with the participle. Keep the auxiliary choice of the Perfekt.",
+      "Nutze hatte oder war mit dem Partizip. Behalte das Hilfsverb aus dem Perfekt."
+    ],
+    "exception": [
+      "After nachdem the auxiliary moves to the end of the subordinate clause.",
+      "Nach nachdem steht das Hilfsverb am Ende des Nebensatzes."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Der Bus ",
+        "word": "war",
+        "wrong": "hatte",
+        "after": " schon abgefahren.",
+        "en": "The bus had already left."
+      },
+      {
+        "key": 1,
+        "before": "Wir ",
+        "word": "hatten",
+        "wrong": "waren",
+        "after": " reserviert.",
+        "en": "We had booked."
+      },
+      {
+        "key": 2,
+        "before": "Nachdem ich gegessen ",
+        "word": "hatte",
+        "wrong": "war",
+        "after": ", ging ich.",
+        "en": "After I had eaten I left."
+      },
+      {
+        "key": 3,
+        "before": "Du ",
+        "word": "warst",
+        "wrong": "hattest",
+        "after": " eingeschlafen.",
+        "en": "You had fallen asleep."
+      },
+      {
+        "key": 4,
+        "before": "Er hatte alles ",
+        "word": "vergessen",
+        "wrong": "gevergessen",
+        "after": ".",
+        "en": "He had forgotten everything."
+      }
+    ]
+  },
+  {
+    "id": "demo",
+    "title": "Demonstrativ- und Indefinitpronomen",
+    "english": "Demonstratives and indefinite pronouns",
+    "level": "A2",
+    "category": "Pronomen",
+    "visual": "Deklination",
+    "sources": [
+      "A2.29",
+      "A2.31"
+    ],
+    "prerequisites": [
+      "pron"
+    ],
+    "related": [
+      "gender"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Point to something or leave the identity open.",
+      "Zeige auf etwas oder lasse die Person offen."
+    ],
+    "detail": [
+      "Dieser follows the definite article endings. Jemand refers to an unspecified person and etwas to a thing.",
+      "Dieser folgt den Endungen des bestimmten Artikels. Jemand bezeichnet eine unbestimmte Person und etwas eine Sache."
+    ],
+    "exception": [
+      "In the plural dative, standalone denen differs from the article den.",
+      "Im Dativ Plural unterscheidet sich das selbständige denen vom Artikel den."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "",
+        "word": "Dieser",
+        "wrong": "Dieses",
+        "after": " Zug hält hier.",
+        "en": "This train stops here."
+      },
+      {
+        "key": 1,
+        "before": "Ich nehme ",
+        "word": "diesen",
+        "wrong": "dieser",
+        "after": " Stift.",
+        "en": "I will take this pen."
+      },
+      {
+        "key": 2,
+        "before": "Mit ",
+        "word": "dieser",
+        "wrong": "diesem",
+        "after": " Karte geht es.",
+        "en": "This card works."
+      },
+      {
+        "key": 3,
+        "before": "Hat ",
+        "word": "jemand",
+        "wrong": "jemanden",
+        "after": " angerufen?",
+        "en": "Did someone call?"
+      },
+      {
+        "key": 4,
+        "before": "Mit ",
+        "word": "denen",
+        "wrong": "den",
+        "after": " spreche ich später.",
+        "en": "I will speak to those people later."
+      }
+    ]
+  },
+  {
+    "id": "future",
+    "title": "Futur I und werden",
+    "english": "Future and change",
+    "level": "A2",
+    "category": "Verben",
+    "visual": "Zeiten",
+    "sources": [
+      "A2.32",
+      "B1.35"
+    ],
+    "prerequisites": [
+      "verb"
+    ],
+    "related": [
+      "passiv"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Predict an event or describe change.",
+      "Sage etwas voraus oder beschreibe eine Veränderung."
+    ],
+    "detail": [
+      "Conjugated werden with an infinitive forms Futur I. With an adjective it describes a change.",
+      "Werden mit Infinitiv bildet das Futur I. Mit einem Adjektiv beschreibt es eine Veränderung."
+    ],
+    "exception": [
+      "Present tense often expresses a planned future if time is clear.",
+      "Bei klarem Zeitpunkt steht für Pläne oft das Präsens."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich ",
+        "word": "werde",
+        "wrong": "wirst",
+        "after": " anrufen.",
+        "en": "I will call."
+      },
+      {
+        "key": 1,
+        "before": "Du ",
+        "word": "wirst",
+        "wrong": "werdest",
+        "after": " es sehen.",
+        "en": "You will see."
+      },
+      {
+        "key": 2,
+        "before": "Wir werden bald ",
+        "word": "reisen",
+        "wrong": "gereist",
+        "after": ".",
+        "en": "We will travel soon."
+      },
+      {
+        "key": 3,
+        "before": "Es ",
+        "word": "wird",
+        "wrong": "werden",
+        "after": " dunkel.",
+        "en": "It is getting dark."
+      },
+      {
+        "key": 4,
+        "before": "Ihr ",
+        "word": "werdet",
+        "wrong": "wird",
+        "after": " staunen.",
+        "en": "You will be amazed."
+      }
+    ]
+  },
+  {
+    "id": "neg",
+    "title": "Negation",
+    "english": "Negation with nicht and kein",
+    "level": "A2",
+    "category": "Satzbau",
+    "visual": "Beispiele",
+    "sources": [
+      "A2.33",
+      "B2.24",
+      "B2.25",
+      "B2.26"
+    ],
+    "prerequisites": [
+      "gender"
+    ],
+    "related": [
+      "order"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Decide what you want to deny.",
+      "Was möchtest du verneinen?"
+    ],
+    "detail": [
+      "Kein replaces ein or a zero article in ordinary noun negation. Nicht can negate a quality, action or contrasting phrase.",
+      "Kein ersetzt bei einfacher Negation ein oder den Nullartikel. Nicht verneint eine Eigenschaft, Handlung oder einen Gegensatz."
+    ],
+    "exception": [
+      "Put nicht directly before the contrasted element. Whole-clause negation often precedes the final verb part.",
+      "Nicht steht vor dem betonten Gegensatz. Satznegation steht oft vor dem letzten Verbteil."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich habe ",
+        "word": "keinen",
+        "wrong": "kein",
+        "after": " Hunger.",
+        "en": "I am not hungry."
+      },
+      {
+        "key": 1,
+        "before": "Das ist ",
+        "word": "nicht",
+        "wrong": "kein",
+        "after": " teuer.",
+        "en": "That is not expensive."
+      },
+      {
+        "key": 2,
+        "before": "Wir haben ",
+        "word": "keine",
+        "wrong": "keinen",
+        "after": " Tickets.",
+        "en": "We have no tickets."
+      },
+      {
+        "key": 3,
+        "before": "Er kann ",
+        "word": "nicht",
+        "wrong": "keine",
+        "after": " kommen.",
+        "en": "He cannot come."
+      },
+      {
+        "key": 4,
+        "before": "Sie trinkt ",
+        "word": "keinen",
+        "wrong": "keine",
+        "after": " Kaffee.",
+        "en": "She does not drink coffee."
+      }
+    ]
+  },
+  {
+    "id": "temporal",
+    "title": "Temporalsätze",
+    "english": "Time clauses",
+    "level": "B1",
+    "category": "Satzbau",
+    "visual": "Beispiele",
+    "sources": [
+      "B1.20",
+      "B1.21",
+      "B2.30",
+      "B2.31"
+    ],
+    "prerequisites": [
+      "sub"
+    ],
+    "related": [
+      "plus"
+    ],
+    "difficulty": 3,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Place one event relative to another.",
+      "Ordne Ereignisse zeitlich ein."
+    ],
+    "detail": [
+      "Use als for a single past situation and wenn for repetition or future conditions. Nachdem marks the earlier action, bevor the later one.",
+      "Als steht für eine einzelne vergangene Situation, wenn für Wiederholung oder zukünftige Bedingungen. Nachdem markiert die frühere, bevor die spätere Handlung."
+    ],
+    "exception": [
+      "Wann introduces a time question, including an indirect one.",
+      "Wann leitet auch indirekte Zeitfragen ein."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "",
+        "word": "Als",
+        "wrong": "Wann",
+        "after": " ich klein war, lebte ich in Mainz.",
+        "en": "When I was little I lived in Mainz."
+      },
+      {
+        "key": 1,
+        "before": "Immer ",
+        "word": "wenn",
+        "wrong": "als",
+        "after": " es schneit, freue ich mich.",
+        "en": "Whenever it snows I am happy."
+      },
+      {
+        "key": 2,
+        "before": "Ich weiß, ",
+        "word": "wann",
+        "wrong": "als",
+        "after": " er ankommt.",
+        "en": "I know when he arrives."
+      },
+      {
+        "key": 3,
+        "before": "Bevor du ",
+        "word": "gehst",
+        "wrong": "gehen",
+        "after": ", ruf an.",
+        "en": "Call before you leave."
+      },
+      {
+        "key": 4,
+        "before": "Wir warten, bis der Laden ",
+        "word": "öffnet",
+        "wrong": "öffnen",
+        "after": ".",
+        "en": "We wait until the shop opens."
+      }
+    ]
+  },
+  {
+    "id": "passiv",
+    "title": "Vorgangspassiv",
+    "english": "Passive voice and processes",
+    "level": "B1",
+    "category": "Verben",
+    "visual": "Umformung",
+    "sources": [
+      "B1.30",
+      "B1.31",
+      "B1.32",
+      "B1.36",
+      "C1.3",
+      "C1.4",
+      "C1.5",
+      "C1.23"
+    ],
+    "prerequisites": [
+      "akk"
+    ],
+    "related": [
+      "state"
+    ],
+    "difficulty": 3,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Focus on a process rather than its agent.",
+      "Stelle den Vorgang in den Mittelpunkt."
+    ],
+    "detail": [
+      "Make the accusative object the subject. Combine werden with the participle. The agent can be omitted or added with von and Dativ.",
+      "Das Akkusativobjekt wird Subjekt. Kombiniere werden mit dem Partizip. Der Handelnde kann fehlen oder mit von und Dativ stehen."
+    ],
+    "exception": [
+      "A dative object stays dative, so some passives have no subject. Perfekt uses worden.",
+      "Ein Dativobjekt bleibt im Dativ, daher gibt es subjektlose Passivsätze. Im Perfekt steht worden."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Der Code ",
+        "word": "wird",
+        "wrong": "werden",
+        "after": " geprüft.",
+        "en": "The code is being checked."
+      },
+      {
+        "key": 1,
+        "before": "Die Fenster ",
+        "word": "werden",
+        "wrong": "wird",
+        "after": " gereinigt.",
+        "en": "The windows are being cleaned."
+      },
+      {
+        "key": 2,
+        "before": "Dem Gast ",
+        "word": "wurde",
+        "wrong": "wurden",
+        "after": " geholfen.",
+        "en": "The guest was helped."
+      },
+      {
+        "key": 3,
+        "before": "Die Tür ist geöffnet ",
+        "word": "worden",
+        "wrong": "geworden",
+        "after": ".",
+        "en": "The door has been opened."
+      },
+      {
+        "key": 4,
+        "before": "Das muss geändert ",
+        "word": "werden",
+        "wrong": "wird",
+        "after": ".",
+        "en": "That has to be changed."
+      }
+    ]
+  },
+  {
+    "id": "lassen",
+    "title": "Brauchen und sich lassen",
+    "english": "Necessity and possibility",
+    "level": "B1",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "B1.39"
+    ],
+    "prerequisites": [
+      "modal"
+    ],
+    "related": [
+      "passiv"
+    ],
+    "difficulty": 3,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Express lack of necessity or feasibility.",
+      "Drücke fehlende Notwendigkeit oder Machbarkeit aus."
+    ],
+    "detail": [
+      "Use nicht brauchen with zu and infinitive for no obligation. Sich lassen with bare infinitive expresses possibility.",
+      "Nicht brauchen mit zu und Infinitiv verneint eine Pflicht. Sich lassen mit Infinitiv ohne zu zeigt eine Möglichkeit."
+    ],
+    "exception": [
+      "With a noun brauchen is an ordinary transitive verb.",
+      "Mit Nomen ist brauchen ein normales transitives Verb."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Du brauchst nicht ",
+        "word": "zu warten",
+        "wrong": "zu wartest",
+        "after": ".",
+        "en": "You need not wait."
+      },
+      {
+        "key": 1,
+        "before": "Das lässt ",
+        "word": "sich",
+        "wrong": "ihm",
+        "after": " ändern.",
+        "en": "That can be changed."
+      },
+      {
+        "key": 2,
+        "before": "Wir brauchen ",
+        "word": "einen",
+        "wrong": "ein",
+        "after": " Termin.",
+        "en": "We need an appointment."
+      },
+      {
+        "key": 3,
+        "before": "Die Dateien ",
+        "word": "lassen",
+        "wrong": "lässt",
+        "after": " sich öffnen.",
+        "en": "The files can be opened."
+      },
+      {
+        "key": 4,
+        "before": "Ihr braucht nur ",
+        "word": "anzurufen",
+        "wrong": "zu anrufen",
+        "after": ".",
+        "en": "You only need to call."
+      }
+    ]
+  },
+  {
+    "id": "plural",
+    "title": "Pluralformen",
+    "english": "Plural noun forms",
+    "level": "B2",
+    "category": "Nomen",
+    "visual": "Beispiele",
+    "sources": [
+      "B2.7",
+      "B2.8"
+    ],
+    "prerequisites": [
+      "gender"
+    ],
+    "related": [
+      "dat"
+    ],
+    "difficulty": 4,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Learn the plural together with the singular.",
+      "Lerne den Plural gleich mit dem Singular."
+    ],
+    "detail": [
+      "Common endings include -e, -(e)n, -er and -s. Some words change only a vowel or stay unchanged.",
+      "Häufig sind -e, -(e)n, -er und -s. Manche Wörter ändern nur den Vokal oder bleiben gleich."
+    ],
+    "exception": [
+      "An umlaut can accompany an ending. There is no single reliable ending for every gender.",
+      "Ein Umlaut kann zur Endung hinzukommen. Kein Genus hat nur eine einzige sichere Endung."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Zwei ",
+        "word": "Bücher",
+        "wrong": "Buche",
+        "after": " fehlen.",
+        "en": "Two books are missing."
+      },
+      {
+        "key": 1,
+        "before": "Drei ",
+        "word": "Autos",
+        "wrong": "Auten",
+        "after": " warten.",
+        "en": "Three cars are waiting."
+      },
+      {
+        "key": 2,
+        "before": "Viele ",
+        "word": "Frauen",
+        "wrong": "Fraus",
+        "after": " arbeiten hier.",
+        "en": "Many women work here."
+      },
+      {
+        "key": 3,
+        "before": "Beide ",
+        "word": "Väter",
+        "wrong": "Vaters",
+        "after": " kochen.",
+        "en": "Both fathers cook."
+      },
+      {
+        "key": 4,
+        "before": "Die ",
+        "word": "Fenster",
+        "wrong": "Fenstern",
+        "after": " sind offen.",
+        "en": "The windows are open."
+      }
+    ]
+  },
+  {
+    "id": "teka",
+    "title": "TeKaMoLo",
+    "english": "Middle field and object order",
+    "level": "B2",
+    "category": "Satzbau",
+    "visual": "Satzbau",
+    "sources": [
+      "B2.20",
+      "B2.21",
+      "B2.22",
+      "B2.23"
+    ],
+    "prerequisites": [
+      "order"
+    ],
+    "related": [
+      "dat"
+    ],
+    "difficulty": 4,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Arrange information in the middle field.",
+      "Ordne Angaben im Mittelfeld."
+    ],
+    "detail": [
+      "Time, reason, manner and place are a useful neutral sequence. With two full noun objects, dative often precedes accusative.",
+      "Temporal, kausal, modal und lokal ist eine neutrale Tendenz. Bei zwei Nomen steht Dativ oft vor Akkusativ."
+    ],
+    "exception": [
+      "Focus changes order. With two unstressed personal pronouns, accusative usually comes first.",
+      "Betonung ändert die Reihenfolge. Bei zwei unbetonten Personalpronomen steht meist der Akkusativ zuerst."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich fahre morgen mit dem Rad ",
+        "word": "zur",
+        "wrong": "zum",
+        "after": " Arbeit.",
+        "en": "I cycle to work tomorrow."
+      },
+      {
+        "key": 1,
+        "before": "Er gibt ",
+        "word": "dem",
+        "wrong": "den",
+        "after": " Kind das Buch.",
+        "en": "He gives the child the book."
+      },
+      {
+        "key": 2,
+        "before": "Sie zeigt es ",
+        "word": "mir",
+        "wrong": "mich",
+        "after": " morgen.",
+        "en": "She will show it to me tomorrow."
+      },
+      {
+        "key": 3,
+        "before": "Wir sind gestern wegen des Streiks zu Fuß ",
+        "word": "gegangen",
+        "wrong": "gehen",
+        "after": ".",
+        "en": "We walked yesterday because of the strike."
+      },
+      {
+        "key": 4,
+        "before": "Heute ",
+        "word": "fahren wir",
+        "wrong": "wir fahren",
+        "after": " gemeinsam nach Bonn.",
+        "en": "We travel to Bonn together today."
+      }
+    ]
+  },
+  {
+    "id": "adverb",
+    "title": "Adverbiale Nebensätze",
+    "english": "Concession, contrast and manner",
+    "level": "B2",
+    "category": "Satzbau",
+    "visual": "Satzbau",
+    "sources": [
+      "B1.12",
+      "B2.28",
+      "B2.29",
+      "B2.32"
+    ],
+    "prerequisites": [
+      "sub"
+    ],
+    "related": [
+      "temporal"
+    ],
+    "difficulty": 4,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Name an obstacle, method or contrast.",
+      "Nenne Hindernis, Methode oder Gegensatz."
+    ],
+    "detail": [
+      "Obwohl signals an unexpected outcome. Indem introduces a method. Während can contrast two facts.",
+      "Obwohl markiert eine unerwartete Folge. Indem nennt eine Methode. Während kann zwei Tatsachen gegenüberstellen."
+    ],
+    "exception": [
+      "Trotzdem introduces a main clause. Während can also mean simultaneous time.",
+      "Trotzdem leitet einen Hauptsatz ein. Während kann auch Gleichzeitigkeit zeigen."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Obwohl es schneit, ",
+        "word": "fahren wir",
+        "wrong": "wir fahren",
+        "after": " los.",
+        "en": "Although it is snowing we set off."
+      },
+      {
+        "key": 1,
+        "before": "Er lernt, indem er laut ",
+        "word": "liest",
+        "wrong": "lesen",
+        "after": ".",
+        "en": "He learns by reading aloud."
+      },
+      {
+        "key": 2,
+        "before": "Während ich koche, ",
+        "word": "räumt sie",
+        "wrong": "sie räumt",
+        "after": " auf.",
+        "en": "While I cook she tidies up."
+      },
+      {
+        "key": 3,
+        "before": "Wir gehen, obwohl es ",
+        "word": "regnet",
+        "wrong": "regnen",
+        "after": ".",
+        "en": "We go although it is raining."
+      },
+      {
+        "key": 4,
+        "before": "Falls du Zeit hast, ",
+        "word": "ruf mich",
+        "wrong": "mich ruf",
+        "after": " an.",
+        "en": "If you have time call me."
+      }
+    ]
+  },
+  {
+    "id": "zu",
+    "title": "Infinitiv mit zu und Finalsätze",
+    "english": "Infinitive and purpose clauses",
+    "level": "B2",
+    "category": "Satzbau",
+    "visual": "Beispiele",
+    "sources": [
+      "A2.28",
+      "B2.33",
+      "B2.36",
+      "B2.38"
+    ],
+    "prerequisites": [
+      "sub"
+    ],
+    "related": [
+      "prefix"
+    ],
+    "difficulty": 4,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Link intentions and purposes.",
+      "Verknüpfe Absichten und Ziele."
+    ],
+    "detail": [
+      "Use um … zu for a shared subject and damit for a separate subject. Insert zu inside a separable infinitive.",
+      "Bei gleichem Subjekt passt um … zu, bei eigenem Subjekt damit. Bei trennbaren Verben steht zu im Infinitiv."
+    ],
+    "exception": [
+      "Modal verbs such as können take the bare infinitive.",
+      "Modalverben wie können stehen mit Infinitiv ohne zu."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich versuche, früh ",
+        "word": "aufzustehen",
+        "wrong": "zu aufstehen",
+        "after": ".",
+        "en": "I try to get up early."
+      },
+      {
+        "key": 1,
+        "before": "Er spart, um zu ",
+        "word": "reisen",
+        "wrong": "reist",
+        "after": ".",
+        "en": "He saves up to travel."
+      },
+      {
+        "key": 2,
+        "before": "Ich helfe, damit du Zeit ",
+        "word": "hast",
+        "wrong": "haben",
+        "after": ".",
+        "en": "I help so you have time."
+      },
+      {
+        "key": 3,
+        "before": "Wir hoffen, dich zu ",
+        "word": "sehen",
+        "wrong": "siehst",
+        "after": ".",
+        "en": "We hope to see you."
+      },
+      {
+        "key": 4,
+        "before": "Es ist wichtig, ",
+        "word": "zuzuhören",
+        "wrong": "zu zuhören",
+        "after": ".",
+        "en": "It is important to listen."
+      }
+    ]
+  },
+  {
+    "id": "state",
+    "title": "Zustandspassiv",
+    "english": "Resulting states",
+    "level": "C1",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "C1.6",
+      "C1.7"
+    ],
+    "prerequisites": [
+      "passiv"
+    ],
+    "related": [
+      "perfekt"
+    ],
+    "difficulty": 5,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Describe what is true after an action.",
+      "Beschreibe das Ergebnis einer Handlung."
+    ],
+    "detail": [
+      "Sein plus participle presents a state. Compare die Tür wird geöffnet during the action with die Tür ist geöffnet afterwards.",
+      "Sein plus Partizip bezeichnet den Zustand. Vergleiche die Tür wird geöffnet während der Handlung und die Tür ist geöffnet danach."
+    ],
+    "exception": [
+      "Some participles behave like adjectives. Context matters more than the form alone.",
+      "Manche Partizipien verhalten sich wie Adjektive. Der Kontext entscheidet mit."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Das Büro ",
+        "word": "ist",
+        "wrong": "sind",
+        "after": " geschlossen.",
+        "en": "The office is closed."
+      },
+      {
+        "key": 1,
+        "before": "Alle Plätze ",
+        "word": "sind",
+        "wrong": "ist",
+        "after": " belegt.",
+        "en": "All seats are occupied."
+      },
+      {
+        "key": 2,
+        "before": "Der Akku war bereits ",
+        "word": "geladen",
+        "wrong": "geladet",
+        "after": ".",
+        "en": "The battery was already charged."
+      },
+      {
+        "key": 3,
+        "before": "Die Tickets waren ",
+        "word": "bezahlt",
+        "wrong": "gebezahlt",
+        "after": ".",
+        "en": "The tickets were paid for."
+      },
+      {
+        "key": 4,
+        "before": "Das Problem ist längst ",
+        "word": "gelöst",
+        "wrong": "gelösen",
+        "after": ".",
+        "en": "The problem has long been solved."
+      }
+    ]
+  },
+  {
+    "id": "fvg",
+    "title": "Funktionsverbgefüge",
+    "english": "Light verb constructions",
+    "level": "C1",
+    "category": "Wortschatz",
+    "visual": "Beispiele",
+    "sources": [
+      "C1.8",
+      "C1.9",
+      "C1.10",
+      "C1.11",
+      "C1.12",
+      "C1.13"
+    ],
+    "prerequisites": [
+      "akk"
+    ],
+    "related": [
+      "nominal"
+    ],
+    "difficulty": 5,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Recognize an action carried by a noun.",
+      "Erkenne eine Handlung im Nomen."
+    ],
+    "detail": [
+      "In formal combinations the noun carries most of the meaning. Eine Entscheidung treffen often corresponds to entscheiden.",
+      "In formellen Verbindungen trägt das Nomen viel Bedeutung. Eine Entscheidung treffen entspricht oft entscheiden."
+    ],
+    "exception": [
+      "Articles and prepositions are part of the expression. Learn them as a unit.",
+      "Artikel und Präpositionen gehören zur Wendung. Lerne sie als Einheit."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Wir treffen ",
+        "word": "eine",
+        "wrong": "einen",
+        "after": " Entscheidung.",
+        "en": "We make a decision."
+      },
+      {
+        "key": 1,
+        "before": "Die Regel tritt in ",
+        "word": "Kraft",
+        "wrong": "Kräften",
+        "after": ".",
+        "en": "The rule takes effect."
+      },
+      {
+        "key": 2,
+        "before": "Er stellt ",
+        "word": "einen",
+        "wrong": "ein",
+        "after": " Antrag.",
+        "en": "He submits an application."
+      },
+      {
+        "key": 3,
+        "before": "Das kommt in ",
+        "word": "Frage",
+        "wrong": "Fraget",
+        "after": ".",
+        "en": "That is an option."
+      },
+      {
+        "key": 4,
+        "before": "Sie nimmt Bezug ",
+        "word": "auf",
+        "wrong": "bei",
+        "after": " den Brief.",
+        "en": "She refers to the letter."
+      }
+    ]
+  },
+  {
+    "id": "subjective",
+    "title": "Subjektive Modalverben",
+    "english": "Inference and hearsay",
+    "level": "C1",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "C1.19",
+      "C1.23",
+      "C1.24",
+      "C1.30"
+    ],
+    "prerequisites": [
+      "modal"
+    ],
+    "related": [
+      "k2"
+    ],
+    "difficulty": 5,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Signal confidence or distance from a claim.",
+      "Zeige Gewissheit oder Distanz zu einer Aussage."
+    ],
+    "detail": [
+      "Muss can indicate a strong inference, könnte a possibility and soll hearsay. Use a perfect infinitive for a past event.",
+      "Muss kann eine sichere Folgerung zeigen, könnte eine Möglichkeit und soll Hörensagen. Für vergangene Ereignisse steht der Infinitiv Perfekt."
+    ],
+    "exception": [
+      "Context separates obligation from inference. Wollen can report a claim made by the subject.",
+      "Der Kontext trennt Pflicht und Vermutung. Wollen kann eine eigene Behauptung wiedergeben."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Das ",
+        "word": "muss",
+        "wrong": "müssen",
+        "after": " ein Fehler sein.",
+        "en": "That must be a mistake."
+      },
+      {
+        "key": 1,
+        "before": "Er könnte den Zug ",
+        "word": "verpasst",
+        "wrong": "geverpasst",
+        "after": " haben.",
+        "en": "He might have missed the train."
+      },
+      {
+        "key": 2,
+        "before": "Sie soll bereits gegangen ",
+        "word": "sein",
+        "wrong": "haben",
+        "after": ".",
+        "en": "She is said to have left already."
+      },
+      {
+        "key": 3,
+        "before": "Das dürfte ",
+        "word": "stimmen",
+        "wrong": "stimmt",
+        "after": ".",
+        "en": "That is probably right."
+      },
+      {
+        "key": 4,
+        "before": "Er will nichts gesehen ",
+        "word": "haben",
+        "wrong": "sein",
+        "after": ".",
+        "en": "He claims to have seen nothing."
+      }
+    ]
+  },
+  {
+    "id": "k1",
+    "title": "Konjunktiv I",
+    "english": "Reported speech",
+    "level": "C1",
+    "category": "Verben",
+    "visual": "Umformung",
+    "sources": [
+      "C1.32",
+      "C1.33",
+      "C1.34"
+    ],
+    "prerequisites": [
+      "sub"
+    ],
+    "related": [
+      "k2"
+    ],
+    "difficulty": 5,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Attribute a statement to another speaker.",
+      "Ordne eine Aussage einer anderen Person zu."
+    ],
+    "detail": [
+      "Use the present stem and usually -e in third singular. Sein gives sei. Past reports use habe or sei with a participle.",
+      "Nutze den Präsensstamm und in der dritten Person Singular meist -e. Sein ergibt sei. Vergangenes steht mit habe oder sei plus Partizip."
+    ],
+    "exception": [
+      "If indicative and Konjunktiv I coincide, formal reports often use Konjunktiv II instead.",
+      "Bei Gleichheit mit dem Indikativ steht in formellen Berichten oft Konjunktiv II."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Er sagt, er ",
+        "word": "sei",
+        "wrong": "seien",
+        "after": " bereit.",
+        "en": "He says he is ready."
+      },
+      {
+        "key": 1,
+        "before": "Sie erklärt, sie ",
+        "word": "habe",
+        "wrong": "habest",
+        "after": " bezahlt.",
+        "en": "She explains she paid."
+      },
+      {
+        "key": 2,
+        "before": "Er meint, er ",
+        "word": "kenne",
+        "wrong": "kennest",
+        "after": " den Weg.",
+        "en": "He says he knows the way."
+      },
+      {
+        "key": 3,
+        "before": "Der Arzt sagt, er ",
+        "word": "komme",
+        "wrong": "kommen",
+        "after": " später.",
+        "en": "The doctor says he will come later."
+      },
+      {
+        "key": 4,
+        "before": "Sie berichtet, er sei gut ",
+        "word": "angekommen",
+        "wrong": "geankommen",
+        "after": ".",
+        "en": "She reports that he arrived safely."
+      }
+    ]
+  },
+  {
+    "id": "nominal",
+    "title": "Nominalisierung und Verbalisierung",
+    "english": "Nominalization and verbal style",
+    "level": "C1",
+    "category": "Nomen",
+    "visual": "Beispiele",
+    "sources": [
+      "B2.16",
+      "C1.36",
+      "C1.37",
+      "C1.38"
+    ],
+    "prerequisites": [
+      "gen",
+      "sub"
+    ],
+    "related": [
+      "fvg"
+    ],
+    "difficulty": 5,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Switch between formal noun phrases and clauses.",
+      "Wechsle zwischen Nominalgruppen und Nebensätzen."
+    ],
+    "detail": [
+      "Turn an action into a capitalized noun. Replace a connector with a suitable preposition and adjust the case, for example nachdem → nach + Dativ.",
+      "Bilde aus der Handlung ein großgeschriebenes Nomen. Ersetze den Konnektor durch eine Präposition mit Kasus, etwa nachdem → nach mit Dativ."
+    ],
+    "exception": [
+      "Recover who acts before expanding a noun phrase. A genitive can refer to an agent or an affected object.",
+      "Kläre vor der Verbalisierung, wer handelt. Ein Genitiv kann Täter oder betroffenes Objekt bezeichnen."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Nach ",
+        "word": "der",
+        "wrong": "die",
+        "after": " Ankunft rief er an.",
+        "en": "After arriving he called."
+      },
+      {
+        "key": 1,
+        "before": "Beim ",
+        "word": "Lesen",
+        "wrong": "lesen",
+        "after": " lerne ich viel.",
+        "en": "I learn a lot while reading."
+      },
+      {
+        "key": 2,
+        "before": "Die Prüfung ",
+        "word": "des",
+        "wrong": "dem",
+        "after": " Antrags dauert.",
+        "en": "The review of the application takes time."
+      },
+      {
+        "key": 3,
+        "before": "Vor ",
+        "word": "dem",
+        "wrong": "den",
+        "after": " Start sind wir still.",
+        "en": "Before the start we are quiet."
+      },
+      {
+        "key": 4,
+        "before": "Durch ",
+        "word": "die",
+        "wrong": "der",
+        "after": " Änderung sparen wir Zeit.",
+        "en": "The change saves us time."
+      }
+    ]
+  },
+  {
+    "id": "futuretwo",
+    "title": "Futur II",
+    "english": "Future perfect",
+    "level": "B2",
+    "category": "Verben",
+    "visual": "Zeiten",
+    "sources": [],
+    "prerequisites": [
+      "future"
+    ],
+    "related": [
+      "perfekt"
+    ],
+    "difficulty": 4,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "Original",
+    "summary": [
+      "Look back from a future point.",
+      "Blicke von einem späteren Zeitpunkt zurück."
+    ],
+    "detail": [
+      "Combine werden with a past participle and the infinitive haben or sein.",
+      "Verbinde werden mit einem Partizip II und dem Infinitiv haben oder sein."
+    ],
+    "exception": [
+      "It can also be a guess about a past event.",
+      "Auch Vermutungen über Vergangenes sind möglich."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Bis dahin werde ich es geschafft ",
+        "word": "haben",
+        "wrong": "sein",
+        "after": ".",
+        "en": "I will have managed by then."
+      },
+      {
+        "key": 1,
+        "before": "Sie wird schon angekommen ",
+        "word": "sein",
+        "wrong": "haben",
+        "after": ".",
+        "en": "She will probably have arrived already."
+      },
+      {
+        "key": 2,
+        "before": "Wir ",
+        "word": "werden",
+        "wrong": "wird",
+        "after": " alles bezahlt haben.",
+        "en": "We will have paid for everything."
+      },
+      {
+        "key": 3,
+        "before": "Er wird den Termin ",
+        "word": "vergessen",
+        "wrong": "gevergessen",
+        "after": " haben.",
+        "en": "He will have forgotten the appointment."
+      },
+      {
+        "key": 4,
+        "before": "Du ",
+        "word": "wirst",
+        "wrong": "werdest",
+        "after": " es gehört haben.",
+        "en": "You will have heard it."
+      }
+    ]
+  },
+  {
+    "id": "part",
+    "title": "Partizipialattribute",
+    "english": "Participial attributes",
+    "level": "C1",
+    "category": "Adjektive",
+    "visual": "Beispiele",
+    "sources": [],
+    "prerequisites": [
+      "adj"
+    ],
+    "related": [
+      "relative"
+    ],
+    "difficulty": 5,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "Original",
+    "summary": [
+      "Compress a description before a noun.",
+      "Verdichte eine Beschreibung vor dem Nomen."
+    ],
+    "detail": [
+      "Participle I often expresses ongoing activity, participle II often a result. Both take adjective endings.",
+      "Partizip I zeigt oft eine laufende Tätigkeit, Partizip II oft ein Ergebnis. Beide erhalten Adjektivendungen."
+    ],
+    "exception": [
+      "With some intransitive verbs a past participle describes a completed change rather than a passive action.",
+      "Bei manchen intransitiven Verben zeigt Partizip II einen abgeschlossenen Wechsel statt eines Passivs."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Der wartend",
+        "word": "e",
+        "wrong": "er",
+        "after": " Gast liest.",
+        "en": "The waiting guest reads."
+      },
+      {
+        "key": 1,
+        "before": "Die geschlossen",
+        "word": "en",
+        "wrong": "e",
+        "after": " Fenster klappern.",
+        "en": "The closed windows rattle."
+      },
+      {
+        "key": 2,
+        "before": "Ein schlafend",
+        "word": "es",
+        "wrong": "e",
+        "after": " Kind träumt.",
+        "en": "A sleeping child dreams."
+      },
+      {
+        "key": 3,
+        "before": "Wir sehen den abfahrend",
+        "word": "en",
+        "wrong": "er",
+        "after": " Zug.",
+        "en": "We see the departing train."
+      },
+      {
+        "key": 4,
+        "before": "Das gestern angekommen",
+        "word": "e",
+        "wrong": "en",
+        "after": " Paket liegt hier.",
+        "en": "The parcel that arrived yesterday is here."
+      }
+    ]
+  },
+  {
+    "id": "posspro",
+    "title": "Possessivpronomen",
+    "english": "Independent possessive pronouns",
+    "level": "B1",
+    "category": "Pronomen",
+    "visual": "Beispiele",
+    "sources": [],
+    "prerequisites": [
+      "poss"
+    ],
+    "related": [
+      "pron"
+    ],
+    "difficulty": 3,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "Original",
+    "summary": [
+      "Replace a noun with a possessive form.",
+      "Ersetze ein Nomen durch eine Besitzform."
+    ],
+    "detail": [
+      "Standalone possessives show gender, number and case of the missing noun. Der Stift becomes meiner.",
+      "Selbständige Possessivformen zeigen Genus, Numerus und Kasus des fehlenden Nomens. Der Stift wird zu meiner."
+    ],
+    "exception": [
+      "Neuter meins can also be written meines.",
+      "Neben meins steht auch meines."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Der Stift ist ",
+        "word": "meiner",
+        "wrong": "meine",
+        "after": ".",
+        "en": "The pen is mine."
+      },
+      {
+        "key": 1,
+        "before": "Die Tasche ist ",
+        "word": "deine",
+        "wrong": "deiner",
+        "after": ".",
+        "en": "The bag is yours."
+      },
+      {
+        "key": 2,
+        "before": "Das Rad ist ",
+        "word": "meins",
+        "wrong": "meiner",
+        "after": ".",
+        "en": "The bike is mine."
+      },
+      {
+        "key": 3,
+        "before": "Die Schuhe sind ",
+        "word": "unsere",
+        "wrong": "unser",
+        "after": ".",
+        "en": "The shoes are ours."
+      },
+      {
+        "key": 4,
+        "before": "Mein Zug fährt. Wo ist ",
+        "word": "deiner",
+        "wrong": "deine",
+        "after": "?",
+        "en": "My train is leaving. Where is yours?"
+      }
+    ]
+  },
+  {
+    "id": "lage",
+    "title": "Legen oder liegen?",
+    "english": "Placement and position verbs",
+    "level": "A2",
+    "category": "Verben",
+    "visual": "Position",
+    "sources": [
+      "A2.22"
+    ],
+    "prerequisites": [
+      "wechsel"
+    ],
+    "related": [
+      "dat"
+    ],
+    "difficulty": 2,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Distinguish putting something somewhere from its position.",
+      "Unterscheide das Platzieren von der Lage."
+    ],
+    "detail": [
+      "Legen, stellen and setzen create a position. Liegen, stehen and sitzen describe one. With two-way prepositions compare wohin and wo.",
+      "Legen, stellen und setzen schaffen eine Lage. Liegen, stehen und sitzen beschreiben sie. Vergleiche wohin und wo bei Wechselpräpositionen."
+    ],
+    "exception": [
+      "Hängen can describe both placement and position. Look at its object and case.",
+      "Hängen kann beides bedeuten. Achte auf Objekt und Kasus."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich ",
+        "word": "lege",
+        "wrong": "liege",
+        "after": " die Mappe auf den Tisch.",
+        "en": "I put the folder on the table."
+      },
+      {
+        "key": 1,
+        "before": "Die Mappe ",
+        "word": "liegt",
+        "wrong": "legt",
+        "after": " auf dem Tisch.",
+        "en": "The folder is on the table."
+      },
+      {
+        "key": 2,
+        "before": "Wir ",
+        "word": "stellen",
+        "wrong": "stehen",
+        "after": " den Topf auf den Herd.",
+        "en": "We put the pot on the stove."
+      },
+      {
+        "key": 3,
+        "before": "Du ",
+        "word": "sitzt",
+        "wrong": "setzt",
+        "after": " am Fenster.",
+        "en": "You are sitting by the window."
+      },
+      {
+        "key": 4,
+        "before": "Der Hut hängt an ",
+        "word": "der",
+        "wrong": "die",
+        "after": " Tür.",
+        "en": "The hat hangs on the door."
+      }
+    ]
+  },
+  {
+    "id": "compound",
+    "title": "Komposita und Fugenelemente",
+    "english": "Compound nouns and linking sounds",
+    "level": "B2",
+    "category": "Nomen",
+    "visual": "Beispiele",
+    "sources": [
+      "B2.13",
+      "B2.14",
+      "B2.15",
+      "B2.16"
+    ],
+    "prerequisites": [
+      "gender"
+    ],
+    "related": [
+      "plural"
+    ],
+    "difficulty": 4,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Read a compound from the right.",
+      "Lies das Kompositum von rechts."
+    ],
+    "detail": [
+      "The final noun controls gender and plural. Some first elements take a link such as -s-, -en- or -er-. Others join directly.",
+      "Das letzte Nomen bestimmt Genus und Plural. Davor steht manchmal eine Fuge wie -s-, -en- oder -er-, manchmal keine."
+    ],
+    "exception": [
+      "A linking element does not always signal a plural. Learn the whole word.",
+      "Das Fugenelement zeigt nicht immer Plural. Lerne das ganze Wort."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Die ",
+        "word": "Arbeitszeit",
+        "wrong": "Arbeitzeit",
+        "after": " endet bald.",
+        "en": "Working hours end soon."
+      },
+      {
+        "key": 1,
+        "before": "Das ",
+        "word": "Kinderzimmer",
+        "wrong": "Kindzimmer",
+        "after": " ist leer.",
+        "en": "The children's room is empty."
+      },
+      {
+        "key": 2,
+        "before": "Wir brauchen eine ",
+        "word": "Taschenlampe",
+        "wrong": "Taschelampe",
+        "after": ".",
+        "en": "We need a flashlight."
+      },
+      {
+        "key": 3,
+        "before": "Der ",
+        "word": "Schreibtisch",
+        "wrong": "Schreibentisch",
+        "after": " ist neu.",
+        "en": "The desk is new."
+      },
+      {
+        "key": 4,
+        "before": "Die ",
+        "word": "Wanduhr",
+        "wrong": "Wandesuhr",
+        "after": " tickt.",
+        "en": "The wall clock ticks."
+      }
+    ]
+  },
+  {
+    "id": "wish",
+    "title": "Wunsch und Ausruf",
+    "english": "Wishes and exclamations",
+    "level": "B2",
+    "category": "Satzbau",
+    "visual": "Beispiele",
+    "sources": [
+      "B2.19",
+      "C1.28"
+    ],
+    "prerequisites": [
+      "k2"
+    ],
+    "related": [
+      "order"
+    ],
+    "difficulty": 4,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Express an unreal wish or surprise.",
+      "Drücke einen irrealen Wunsch oder Überraschung aus."
+    ],
+    "detail": [
+      "For unreal wishes put Konjunktiv II first or end a wenn clause with it. Doch or nur intensifies the wish.",
+      "Bei irrealen Wünschen steht Konjunktiv II vorn oder am Ende des wenn-Satzes. Doch oder nur verstärkt den Wunsch."
+    ],
+    "exception": [
+      "An exclamation with wie can simply express surprise and need no subjunctive.",
+      "Ein Ausruf mit wie kann Überraschung ohne Konjunktiv zeigen."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "",
+        "word": "Hätte",
+        "wrong": "Hätten",
+        "after": " ich doch Urlaub!",
+        "en": "If only I were on vacation!"
+      },
+      {
+        "key": 1,
+        "before": "Wenn er nur hier ",
+        "word": "wäre",
+        "wrong": "wären",
+        "after": "!",
+        "en": "If only he were here!"
+      },
+      {
+        "key": 2,
+        "before": "",
+        "word": "Könnten",
+        "wrong": "Könnte",
+        "after": " wir doch bleiben!",
+        "en": "If only we could stay!"
+      },
+      {
+        "key": 3,
+        "before": "Wenn du bloß früher gekommen ",
+        "word": "wärst",
+        "wrong": "hättest",
+        "after": "!",
+        "en": "If only you had come earlier!"
+      },
+      {
+        "key": 4,
+        "before": "Wie schön das ",
+        "word": "ist",
+        "wrong": "sind",
+        "after": "!",
+        "en": "How beautiful that is!"
+      }
+    ]
+  },
+  {
+    "id": "ersatz",
+    "title": "Ersatzinfinitiv",
+    "english": "Double infinitives in the past",
+    "level": "C1",
+    "category": "Verben",
+    "visual": "Beispiele",
+    "sources": [
+      "B2.28",
+      "C1.15"
+    ],
+    "prerequisites": [
+      "perfekt",
+      "modal"
+    ],
+    "related": [
+      "sub"
+    ],
+    "difficulty": 5,
+    "minutes": 5,
+    "version": 1,
+    "review": "editorial",
+    "origin": "PDF",
+    "summary": [
+      "Keep both infinitives in modal constructions.",
+      "Behalte beide Infinitive in Modalverbindungen."
+    ],
+    "detail": [
+      "A modal governing a second infinitive uses its infinitive instead of a participle in Perfekt. In a subordinate clause the finite auxiliary precedes the pair.",
+      "Regiert das Modalverb einen Infinitiv, steht im Perfekt der Ersatzinfinitiv. Im Nebensatz steht das finite Hilfsverb vor dem Paar."
+    ],
+    "exception": [
+      "Without a second verb the ordinary participle is possible, as in Das habe ich gewollt.",
+      "Ohne zweites Verb ist das normale Partizip möglich, etwa Das habe ich gewollt."
+    ],
+    "examples": [
+      {
+        "key": 0,
+        "before": "Ich habe gehen ",
+        "word": "müssen",
+        "wrong": "gemusst",
+        "after": ".",
+        "en": "I had to go."
+      },
+      {
+        "key": 1,
+        "before": "Er hat nicht kommen ",
+        "word": "können",
+        "wrong": "gekonnt",
+        "after": ".",
+        "en": "He was unable to come."
+      },
+      {
+        "key": 2,
+        "before": "Wir haben warten ",
+        "word": "wollen",
+        "wrong": "gewollt",
+        "after": ".",
+        "en": "We wanted to wait."
+      },
+      {
+        "key": 3,
+        "before": "Sie blieb, weil sie ",
+        "word": "hat arbeiten müssen",
+        "wrong": "arbeiten müssen hat",
+        "after": ".",
+        "en": "She stayed because she had to work."
+      },
+      {
+        "key": 4,
+        "before": "Du hättest früher anrufen ",
+        "word": "sollen",
+        "wrong": "gesollt",
+        "after": ".",
+        "en": "You should have called earlier."
+      }
+    ]
+  }
+]

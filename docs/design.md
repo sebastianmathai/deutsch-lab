@@ -1,0 +1,18 @@
+# Interface
+The built-in image generator produced the dashboard concept and isolated Berlin art in two passes. Only src/assets/berlin.png ships. All text, fields, graphs and navigation are native controls or code.
+
+## Concept prompt
+
+Design concept, full desktop 1440x1000 screenshot of an art-directed premium German learning dashboard web app DeutschLab. Precise clean airy practical React UI, crisp modern sans, dark navy typography, off-white cool almost white canvas, hairline borders, indigo buttons, soft rounded 16px corners. White 238px left rail, indigo flask Lucide logo and DeutschLab, small spaced group captions and neat icon links Dashboard selected in lavender, Grammar Library, Learning Roadmap, Visual Grammar, Übungen, Grammar Lab, Revision, Speaking Practice, Analytics, My Notebook, Settings. Main top white bar search grammar ctrl K left, right orange flame 0 day streak, moon and lavender initial S profile. Main content centered generous spacing. Heading Guten Tag, Sebastian! with little yellow waving hand, right calendar today's date. Full width medium-height pale lavender banner with large title Wechselpräpositionen, subtitle Location or destination? Choose between Dativ and Akkusativ. and indigo Start lesson arrow button. On right gorgeous custom editorial vector illustration of Berlin skyline including TV tower, Brandenburg Gate, soft purple buildings, foliage, clouds and golden sun, rich indigo and lilac, small yellow tram, seamlessly fading into banner on left. Under banner 2 columns. Left wider white Today's plan with 15 min selector, clean 3 rows with pastel square line icons, descriptive title, small subtitle, min duration and right chevron. Right white Daily goal panel circular indigo ring 0/15 min and days Mon-Sun. Below Your progress white metrics strip with colored icons and zero stats. NO fabricated data. Code-native controls, separable illustration, real balanced dashboard from top to bottom. Responsive continuation stacked for mobile. No device frame.
+
+## Asset prompt
+
+Isolate and regenerate ONLY the beautiful wide Berlin illustration from the reference banner, no UI, no border, no text whatsoever. Landscape 3:1 aspect ratio. Pale even lavender #eee6ff sky and soft clouds. Keep identical detailed illustration of iconic cathedral, TV tower, Brandenburg Gate, golden sun, indigo foliage and yellow tram on right 70%, left 30% empty smooth lavender that transitions to fading city skyline. Buildings and tram grounded on bottom edge. Fill the image edge to edge.
+
+## Visual checks
+- Compared the desktop concept at 1487 by 1058 and the 1440 by 1000 Chromium output. Both use a white navigation rail, four link groups, muted search and a lavender highlight. Keep the 246 px rail and 70 px header in src/style.css.
+- Inter Variable, navy headings and indigo controls preserve the typographic hierarchy. The date comes from Berlin time. The greeting and initial use a local name, initially blank, to avoid embedding personal data.
+- The hero uses the isolated skyline. The tower and tram sit farther right to give long topic titles room. Fixed a visible artwork edge on narrow desktop screens.
+- The plan keeps the original title, primary action and 5/7/3 split for a new 15-minute profile. Removed an unintended Tailwind outline around the goal ring.
+- The last metric shows due reviews instead of revision sessions. The actual history lives in Revision. At small widths panels stack and bottom navigation replaces the rail.
+- Edit semantic variables for both themes together. Keep the case names alongside their colors. Test narrow widths with long German labels and increased text size.
