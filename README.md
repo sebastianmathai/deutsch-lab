@@ -4,6 +4,12 @@ A browser-based German grammar course for A1–C1 revision, built from an offlin
 
 ## Run locally
 
+On this computer you can double-click **DeutschLab.html** in the project folder. This standalone edition includes the app, fonts and illustration. It needs no server or network. Generate it again after changing the app with `npm run build:local`. On a fresh checkout, install the dependencies first with `npm ci`. The generated file stays out of Git and the Pages artifact.
+
+Use the same browser and file location for ongoing study. Browser support for file-based storage varies. Export a backup from Settings before switching browsers or moving between the file edition and a server.
+
+## Run with Vite
+
 Use Node.js 24 and npm. From the project directory run
 
 ```sh
@@ -11,7 +17,7 @@ npm ci
 npm run dev
 ```
 
-Open [the local app](http://localhost:5173/deutsch-lab/) or use the Vite URL if the port changes. Start with an empty browser profile to see the new-learner dashboard. Build with `npm run build` and serve with `npm run preview`. Open the URL ending in /deutsch-lab/. Opening index.html directly from disk will not work.
+Open [the local app](http://localhost:5173/deutsch-lab/) or use the Vite URL if the port changes. Start with an empty browser profile to see the new-learner dashboard. Build with `npm run build` and serve with `npm run preview`. Open the URL ending in /deutsch-lab/. Both index.html files require a server and offer a link to the standalone edition when opened from disk.
 
 ## Study and protect progress
 

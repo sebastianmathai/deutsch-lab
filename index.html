@@ -6,7 +6,35 @@
     <title>DeutschLab · German grammar</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div role="status" style="max-width:36rem;margin:10vh auto;padding:1.5rem;font:1rem/1.6 system-ui;color:#24244b;background:white;border-radius:1rem">
+        <strong>DeutschLab</strong>
+        <p id="startup">Opening your dashboard…</p>
+        <noscript>Enable JavaScript to start DeutschLab.</noscript>
+      </div>
+    </div>
+    <script>
+      const startup = document.getElementById("startup");
+      if (location.protocol === "file:") {
+        const path = location.pathname.endsWith("/dist/index.html")
+          ? "../DeutschLab.html"
+          : "./DeutschLab.html";
+        const link = document.createElement("a");
+        link.href = path + location.hash;
+        link.textContent = "Open DeutschLab.html";
+        startup.replaceChildren(
+          link,
+          " to study directly from disk. If the file is missing, run npm run build:local in the project folder.",
+        );
+      } else {
+        setTimeout(() => {
+          if (startup.isConnected) {
+            startup.textContent =
+              "The app did not start. Refresh this page. If you are hosting DeutschLab, serve the contents of the built dist folder.";
+          }
+        }, 8000);
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

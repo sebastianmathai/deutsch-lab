@@ -5,7 +5,7 @@ export default function Offline() {
   const l = useLang(),
     [on, set] = useState(false),
     [busy, B] = useState(false);
-  const supported = import.meta.env.PROD && "serviceWorker" in navigator,
+  const supported = import.meta.env.PROD && location.protocol !== "file:" && "serviceWorker" in navigator,
     base = import.meta.env.BASE_URL;
   useEffect(() => {
     if (supported)

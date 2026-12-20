@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "build:local": "node scripts/standalone.mjs",
     "build": "npm run typecheck && vite build && node scripts/offline.mjs && node scripts/audit.mjs",
     "preview": "vite preview",
     "lint": "eslint src tests scripts",
